@@ -15,3 +15,9 @@ Instalar dependências:
 ```bash
 pip install requests pytest
 ```
+
+## Publicação
+
+Projeto publicado no GitHub:
+
+https://github.com/PHzin26/AnaliseEsportiva
