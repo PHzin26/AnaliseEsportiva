@@ -1,3 +1,17 @@
 # Análise Esportiva
 
-Projeto em Python para análise esportiva com integração de APIs públicas.
+Aplicação em Python para análise esportiva consumindo API pública de partidas recentes de futebol.
+
+## Funcionalidades
+
+- Consumo de API pública esportiva
+- Exibição de partidas recentes
+- Teste de integração automatizado
+
+## Executar projeto
+
+Instalar dependências:
+
+```bash
+pip install requests pytest
+```
